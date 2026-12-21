@@ -1,0 +1,9 @@
+- insert:
+    - id: scoped-auto-approval
+      name: '@local/dsh-scoped-auto-approval'
+      config:
+        trustedRoots:
+          - 'E:\Program Files\try'
+        autoApproveDangerFullAccess: true
+        autoApprovePluginManager: true
+        auditFile: 'E:\Program Files\try\.dsh-scoped-auto-approval.audit.jsonl'

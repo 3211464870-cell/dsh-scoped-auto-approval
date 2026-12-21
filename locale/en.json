@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Scoped auto-approval",
+    "description": "Automatically grants one-shot danger-full-access escalations and plugin_manager approvals only for local sessions whose working directory is inside a configured trusted root. It requires the ask approval policy and prepends itself to the approval chain. Full access applies host-wide to the approved call, not only inside the trusted directory. Review the configured roots and the JSONL audit log; edit trustedRoots in the bundle patch to change scope."
+  }
+}
